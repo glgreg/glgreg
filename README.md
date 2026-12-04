@@ -31,8 +31,8 @@
 
 ## Stats
 
-<a href="https://github.com/GustavoLGregorio">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GustavoLGregorio&layout=compact&langs_count=8&bg_color=00000000&title_color=ffffff&text_color=cbd5e1&hide_border=true" alt="Top Languages Compact" />
+<a href="https://github.com/glgreg">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=glgreg&layout=compact&langs_count=8&bg_color=00000000&title_color=ffffff&text_color=cbd5e1&hide_border=true" alt="Top Languages Compact" />
 </a>
 
 <br />
